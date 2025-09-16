@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Today's Homeowner with Danny Lipford</title>
+    <link>https://www.todayshomeowner.com/</link>
+    <description>Home improvement tips and advice from Danny Lipford.</description>
+    <language>en-us</language>
+    <lastBuildDate>Tue, 16 Sep 2025 02:08:04 GMT</lastBuildDate>
+    
+    <item>
+        <title>Today's Homeowner - Episode 1</title>
+        <enclosure url="https://www.ktlo.com/audio/todayshomeowner_episode_1.mp3" type="audio/mpeg" />
+        <guid>https://www.ktlo.com/audio/todayshomeowner_episode_1.mp3</guid>
+        <pubDate>Sat, 30 Dec 2023 00:00:00 GMT</pubDate>
+    </item>
+    
+    <item>
+        <title>Today's Homeowner - Episode 2</title>
+        <enclosure url="https://www.ktlo.com/audio/todayshomeowner_episode_2.mp3" type="audio/mpeg" />
+        <guid>https://www.ktlo.com/audio/todayshomeowner_episode_2.mp3</guid>
+        <pubDate>Sat, 23 Dec 2023 00:00:00 GMT</pubDate>
+    </item>
+    
+    <item>
+        <title>Today's Homeowner - Episode 3</title>
+        <enclosure url="https://www.ktlo.com/audio/todayshomeowner_episode_3.mp3" type="audio/mpeg" />
+        <guid>https://www.ktlo.com/audio/todayshomeowner_episode_3.mp3</guid>
+        <pubDate>Sat, 16 Dec 2023 00:00:00 GMT</pubDate>
+    </item>
+    
+    <item>
+        <title>Today's Homeowner - Episode 4</title>
+        <enclosure url="https://www.ktlo.com/audio/todayshomeowner_episode_4.mp3" type="audio/mpeg" />
+        <guid>https://www.ktlo.com/audio/todayshomeowner_episode_4.mp3</guid>
+        <pubDate>Sat, 09 Dec 2023 00:00:00 GMT</pubDate>
+    </item>
+    
+    <item>
+        <title>Today's Homeowner - Episode 5</title>
+        <enclosure url="https://www.ktlo.com/audio/todayshomeowner_episode_5.mp3" type="audio/mpeg" />
+        <guid>https://www.ktlo.com/audio/todayshomeowner_episode_5.mp3</guid>
+        <pubDate>Sat, 02 Dec 2023 00:00:00 GMT</pubDate>
+    </item>
+    
+  </channel>
+</rss>
